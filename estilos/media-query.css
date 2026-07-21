@@ -1,1 +1,44 @@
 @charset "UTF-8";
+
+/* 
+    Typical device breakpoint
+    Mobile (Extra Small): Up to 576px
+    Mobile / Small Tablet (Small): 576px to 767px
+    Tablet (Medium): 768px to 991px
+    Small Desktop / Large Tablet (Large): 992px to 1199px
+    Desktop (Extra Large): 1200px to 1399px
+    Large Desktop (XX-Large): 1400px and up
+*/
+
+@media screen and (min-width: 768px) and (max-width: 992px) {
+    #login{
+        width: 90vw;
+    }
+    #login > #imagem{
+        float: left;
+        width: 30%;
+        height: 100%;
+    }
+    #login > #formulario{
+        float: right;
+        width: 70%;
+    }
+}
+
+@media screen and (min-width: 992px){
+    #login{
+        width: 990px;
+    }
+
+    #login > #imagem{
+        float: left;
+        width: 50%;
+        height: 100%;
+    }
+
+    #login > #formulario{
+        float: right;
+        width: 50%;
+        height: 100%;
+    }
+}
